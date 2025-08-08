@@ -36,3 +36,5 @@ function throttle (func, delay) {
     return result;
   }
 }
+
+// or
