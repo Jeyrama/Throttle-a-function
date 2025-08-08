@@ -21,3 +21,6 @@ Example:
   setTimeout(printResult, 2_500);
   setTimeout(printResult, 2_800);
 */
+
+
+// Solution
