@@ -24,3 +24,15 @@ Example:
 
 
 // Solution
+
+function throttle (func, delay) {
+  let nextAllowed = 0, now = 0, result;
+  return function() {
+    now = Date.now();
+    if (now >= nextAllowed) {
+      nextAllowed = now + delay;
+      result = func.apply(this, arguments);
+    }
+    return result;
+  }
+}
