@@ -38,3 +38,16 @@ function throttle (func, delay) {
 }
 
 // or
+
+function throttle (func, delay) {
+  let lastCall = -Infinity;
+  let lastResult;
+  return function(...args) {
+    if (lastCall + delay <= +Date.now()) {
+      lastCall = +Date.now();
+      lastResult = func.apply(this, args);
+    }
+    
+    return lastResult;
+  };
+}
